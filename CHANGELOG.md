@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 30.4.8 (2026-12-30)
+
+### Bug Fixes
+
+* **deps:** update dependency ts-jest to v29.4.16 e813282
+
 ## 30.4.7 (2026-10-18)
 
 ### Bug Fixes
